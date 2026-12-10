@@ -1,0 +1,6 @@
+{
+  "name": "Moon Sweepers",
+  "description": "Real-time multiplayer lunar sweeping game on a shared persistent Moon with 10-tier tool upgrades and live prize pool tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
